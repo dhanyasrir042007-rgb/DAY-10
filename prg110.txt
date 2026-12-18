@@ -1,0 +1,14 @@
+class Emp
+{
+void method()
+{
+System.out.println(" From Anonymous class");
+}
+}
+public class Main
+{
+public static void main(String[] args)
+{
+new Emp().method();//No need to create reference variable .But can use only once.
+}
+}

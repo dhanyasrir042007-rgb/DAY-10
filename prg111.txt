@@ -1,0 +1,22 @@
+class Dept // Nested class - Dept - Outer class
+{
+  private class Stu // inner class
+  {
+    public void print()
+    {
+    System.out.println("Student details");
+    }
+  }
+  void display_stu()
+  {
+    Stu s = new Stu();
+    s.print();
+  }
+}
+  public class Main
+  {
+  public static void main(String args[]) {
+  Dept d=new Dept();
+  d.display_stu();
+  }
+}

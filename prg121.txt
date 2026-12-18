@@ -1,0 +1,43 @@
+import java.util.*;
+class Student
+{
+private String name;
+private int age;
+public String getName() {
+return name;
+}
+public void setName(String name) {
+this.name = name;
+}
+public int getAge() {
+return age;
+}
+public void setAge(int age) {
+this.age = age;
+}
+}
+class Main 
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : ");
+int a=sc.nextInt();
+Student stu[]=new Student[a];
+sc.nextLine();
+for(int i=0;i<a;i++){
+System.out.print("\nEnter Name : ");
+String name=sc.nextLine();
+System.out.print("Enter Age : ");
+int age=sc.nextInt();
+sc.nextLine();
+stu[i]=new Student();
+stu[i].setName(name);
+stu[i].setAge(age);
+}
+for(int i=0;i<a;i++){
+System.out.println("Name is: " + stu[i].getName());
+System.out.println("Age is: " + stu[i].getAge());
+}
+}
+}

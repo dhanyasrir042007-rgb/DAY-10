@@ -1,0 +1,23 @@
+class Emp
+{
+private static Emp e = new Emp(); // creating reference
+public static Emp getReference() // Emp is a return type - it can return a object / reference variable
+{
+System.out.println("Reference : " + e);
+return e;
+}
+public static void method(String dept)
+{
+System.out.println(" Method for singleton - Dept: " + dept);
+}
+}
+public class Main
+{
+public static void main(String[] args)
+{
+Emp e = Emp.getReference();
+e.method("Sales Dept");
+Emp e1=Emp.getReference();
+e.method("Purchase Dept");
+}
+}

@@ -1,0 +1,13 @@
+class Solution {
+    public boolean checkGoodInteger(int n) {
+        int digsum=0,sqsum=0;
+        while(n>0){
+            int dig=n%10;
+            digsum+=dig;
+            sqsum+=dig*dig;
+            n/=10;
+        }
+        return sqsum-digsum>=50;
+
+    }
+}

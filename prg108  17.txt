@@ -1,0 +1,16 @@
+import java.util.*;
+
+abstract class Emp{
+  void display(){
+    System.out.println("From method");
+  }
+}
+class Manager extends Emp{
+
+}
+class Main{
+  public static void main(String args[]){
+    Manager e=new Manager();
+    e.display();
+  }
+  }
